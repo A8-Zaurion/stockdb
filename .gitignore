@@ -1,0 +1,18 @@
+# ===== 数据目录（几十 GB，不入库）=====
+# 首次运行 数据更新.exe 会自动下载
+data/
+data1/
+mydb/
+
+# ===== 运行时生成 =====
+log.txt
+*.log
+cache.txt
+lgdb.pid
+
+# ===== 系统垃圾 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.pyc
